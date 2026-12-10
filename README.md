@@ -1,9 +1,5 @@
 # DataShadow Loan Eligibility Checkr
 
-*DataShadow Web: Zero-Trust Personal Data Architecture*
-
-**Hackathon:** SpectoV National Hackathon (SNH’26), Web Development track, challenge SNH-WD-03
-
 A loan eligibility checker that keeps sensitive data on the device. The browser classifies every field, decides whether it stays local, is turned into a derived value, or is sent as entered, and the server only ever receives the minimum representation it needs.
 
 > A typical app uploads your whole profile just to answer "am I eligible?". DataShadow sends **0 sensitive fields** instead of 11, and the server **refuses** a raw profile even if the browser tried to send one.
@@ -130,7 +126,9 @@ The browser also does not trust the server blindly: it recomputes the server's E
 - The offline hold lives in memory, so reloading the page while offline loses the held request.
 - Names, PAN and Aadhaar are never sent, so this pre-check cannot complete a real application.
 
-## AI assistance disclosure
+## Acknowledgements
 
-This project was built with AI-assisted development (Claude by Anthropic) for code generation and review. Architecture decisions, testing and verification were done by me.
+This project is adapted from the original [DataShadow – Loan Eligibility Checker](https://github.com/JSWLOM/DataShadow-Loan-Eligibility-Checkr), developed by [Om Jaiswal](https://github.com/JSWLOM).
+
+The original codebase has been reused with the developer's permission as a foundation for independent development and further enhancements.
 
